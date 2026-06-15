@@ -1,0 +1,9 @@
+Package: GitTestingPublic
+Title: Test R Package for DSW GitHub Source Validation - Incompatible
+Version: 0.9.0
+Authors@R: person("Keerthika", "H", email = "keerthika.h@sycamoreinformatics.com", role = c("aut", "cre"))
+Description: A test R package NOT compatible with R 4.5.0. Max supported is R 4.3.3.
+License: MIT
+Encoding: UTF-8
+Depends: R (>= 4.1.0, <= 4.3.3)
+Imports: dplyr (>= 1.0.0), tidyr (>= 1.1.0)
