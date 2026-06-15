@@ -1,12 +1,12 @@
 {
     "name": "custom-r-github-pkg",
-    "version": "1.0.0",
+    "version": "0.9.0",
     "language": "R",
-    "description": "Test R package for GitHub source validation - Compatible with R 4.5.0",
+    "description": "Test R package for GitHub source validation - NOT compatible with R 4.5.0",
     "supported_versions": {
         "R": {
             "min": "4.1.0",
-            "max": "4.5.2"
+            "max": "4.3.3"
         }
     },
     "dependencies": [
