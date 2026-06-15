@@ -1,0 +1,9 @@
+Package: GitTestingPublic
+Title: Test R Package for DSW GitHub Source Validation
+Version: 1.0.0
+Authors@R: person("Keerthika", "H", email = "keerthika.h@sycamoreinformatics.com", role = c("aut", "cre"))
+Description: A test R package to validate GitHub package source in DSW exec config creation.
+License: MIT
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: dplyr (>= 1.0.0), tidyr (>= 1.1.0)
